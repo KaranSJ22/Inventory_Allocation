@@ -1,0 +1,9 @@
+node_modules
+.git
+*.log
+*.zip
+*.pdf
+docs
+tests
+unit
+integration
